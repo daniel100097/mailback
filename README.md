@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" width="64" height="64" alt="Mailback logo">
+
 # Mailback
 
 Self-hosted backup for IMAP email: it keeps an encrypted local copy of your mailboxes that only your browser can read.
